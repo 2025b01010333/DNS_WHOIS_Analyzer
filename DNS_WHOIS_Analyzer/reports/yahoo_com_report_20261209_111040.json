@@ -1,0 +1,113 @@
+{
+    "domain": "yahoo.com",
+    "analysis_date": "2026-12-09T11:10:40.382909",
+    "dns_information": {
+        "A": [
+            "74.6.231.21",
+            "74.6.231.20",
+            "98.137.11.163",
+            "98.137.11.164",
+            "74.6.143.25",
+            "74.6.143.26"
+        ],
+        "AAAA": [
+            "2001:4998:24:120d::1:1",
+            "2001:4998:124:1507::f000",
+            "2001:4998:44:3507::8001",
+            "2001:4998:124:1507::f001",
+            "2001:4998:24:120d::1:0",
+            "2001:4998:44:3507::8000"
+        ],
+        "MX": [
+            {
+                "priority": 1,
+                "mail_server": "mta5.am0.yahoodns.net."
+            },
+            {
+                "priority": 1,
+                "mail_server": "mta7.am0.yahoodns.net."
+            },
+            {
+                "priority": 1,
+                "mail_server": "mta6.am0.yahoodns.net."
+            }
+        ],
+        "NS": [
+            "ns1.yahoo.com.",
+            "ns4.yahoo.com.",
+            "ns2.yahoo.com.",
+            "ns3.yahoo.com.",
+            "ns5.yahoo.com."
+        ],
+        "TXT": [
+            "google-site-verification=2b8irRvU5a2h4Mb-H_fdqNrqWjS00qmPfPcWqm8BhxI",
+            "edb3bff2c0d64622a9b2250438277a59",
+            "_globalsign-domain-verification=3rQPnwMFlx5UmUzSMV-JeDoNEMeG8BYFKvKDsHEzr9",
+            "google-site-verification=GU8WAl0zPqaxdcZqDjuN7pqdfPCpR9Amz9rwxMG91qw",
+            "facebook-domain-verification=gysqrcd69g0ej34f4jfn0huivkym1p",
+            "google-site-verification=GLp01gkFNopm_JItbLxml4iuVbTgJa3rKu0-eq1RvsE",
+            "google-site-verification=Z3-Vh6zqUMgybVH4wQl1GxKSKN7JE13kyCyeZ3TZZ-I",
+            "Zoom=13284637",
+            "_globalsign-domain-verification=zueFvDHyvT-P3wD7UwOPuZmnjGigp4hXphMl8cDIEO",
+            "google-site-verification=xoBvU6aKxP0gYgNL0iXqF0EccAg6nFrO7XxsHnc3iNQ",
+            "google-site-verification=w4N2bNopAWw1xYrdXKORILxx-WW3_LIiyX6dIMIidgk",
+            "google-site-verification=2b0Glh8l2icXIAgAcjOcFx16Jt26yWDgEyrk5hPD-ZY",
+            "v=spf1 redirect=_spf.mail.yahoo.com"
+        ]
+    },
+    "whois_information": {
+        "Domain Name": "YAHOO.COM",
+        "Registrar": "MarkMonitor Inc.",
+        "Creation Date": [
+            "1995-01-18 05:00:00+00:00",
+            "1995-01-18 08:00:00+00:00"
+        ],
+        "Expiration Date": [
+            "2027-01-19 05:00:00+00:00",
+            "2027-01-19 08:00:00+00:00",
+            "2027-01-19 00:00:00+00:00"
+        ],
+        "Updated Date": "2025-12-18 09:16:39+00:00",
+        "Domain Status": [
+            "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+            "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+            "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+            "serverDeleteProhibited https://icann.org/epp#serverDeleteProhibited",
+            "serverTransferProhibited https://icann.org/epp#serverTransferProhibited",
+            "serverUpdateProhibited https://icann.org/epp#serverUpdateProhibited",
+            "clientUpdateProhibited",
+            "clientTransferProhibited",
+            "clientDeleteProhibited",
+            "serverUpdateProhibited",
+            "serverTransferProhibited",
+            "serverDeleteProhibited",
+            "active"
+        ],
+        "Name Servers": [
+            "NS1.YAHOO.COM",
+            "NS2.YAHOO.COM",
+            "NS3.YAHOO.COM",
+            "NS4.YAHOO.COM",
+            "NS5.YAHOO.COM"
+        ],
+        "Registrant": "REDACTED REGISTRANT",
+        "Organization": "REDACTED FOR PRIVACY",
+        "Country": "US"
+    },
+    "security_analysis": {
+        "SPF": {
+            "status": "Present",
+            "records": [
+                "v=spf1 redirect=_spf.mail.yahoo.com"
+            ],
+            "observation": "Review the SPF ending policy."
+        },
+        "DMARC": {
+            "status": "Present",
+            "records": [
+                "v=DMARC1; p=reject; pct=100; rua=mailto:d@rua.agari.com; ruf=mailto:d@ruf.agari.com;"
+            ],
+            "observation": "DMARC policy: p=reject"
+        }
+    }
+}

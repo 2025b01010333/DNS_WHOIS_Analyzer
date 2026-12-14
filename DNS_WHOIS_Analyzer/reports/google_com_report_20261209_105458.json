@@ -1,0 +1,108 @@
+{
+    "domain": "google.com",
+    "analysis_date": "2026-12-09T10:54:58.123771",
+    "dns_information": {
+        "A": [
+            "142.250.118.138",
+            "142.250.118.102",
+            "142.250.118.113",
+            "142.250.118.101",
+            "142.250.118.139",
+            "142.250.118.100"
+        ],
+        "AAAA": [
+            "2404:6800:4013:800::64",
+            "2404:6800:4013:800::8a",
+            "2404:6800:4013:800::71",
+            "2404:6800:4013:800::8b"
+        ],
+        "MX": [
+            {
+                "priority": 10,
+                "mail_server": "smtp.google.com."
+            }
+        ],
+        "NS": [
+            "ns2.google.com.",
+            "ns4.google.com.",
+            "ns3.google.com.",
+            "ns1.google.com."
+        ],
+        "TXT": [
+            "work-accounts-domain-verification=Tcj6JjIMZOw2KsSEw2Nt2rLae89tN6",
+            "onetrust-domain-verification=0d477fe608074e6f9c12bca7826035cc",
+            "onetrust-domain-verification=6d685f1d41a94696ad7ef771f68993e0",
+            "google-site-verification=TV9-DBe4R80X4v0M4U_bd_J9cpOJM0nikft0jAgjmsQ",
+            "apple-domain-verification=30afIBcvSuDV2PLX",
+            "_r4rd1pvwyrpi7sw4a3hzmw8e51yh9td",
+            "google-site-verification=wD8N7i1JTNTkezJ49swvWW48f8_9xveREV4oB-0Hf5o",
+            "docusign=1b0a6754-49b1-4db5-8540-d2c12664b289",
+            "globalsign-smime-dv=CDYX+XFHUw2wml6/Gb8+59BsH31KzUr6c1l2BPvqKX8=",
+            "MS=E4A68B9AB2BB9670BCE15412F62916164C0B20BB",
+            "google-site-verification=4ibFUgB-wXLQ_S7vsXVomSTVamuOXBiVAzpR5IZ87D0",
+            "arcules-domain-verification=2R4t5G7nI6tRCo61lpxxbLksPYstxhGmtV75cpr8x9K",
+            "docusign=05958488-4752-4ef2-95eb-aa7ba8a3bd0e",
+            "Z29vZ2xl",
+            "facebook-domain-verification=22rm551cu4k0ab0bxsw536tlds4h95",
+            "cisco-ci-domain-verification=47c38bc8c4b74b7233e9053220c1bbe76bcc1cd33c7acf7acd36cd6a5332004b",
+            "v=spf1 include:_spf.google.com ~all"
+        ]
+    },
+    "whois_information": {
+        "Domain Name": "GOOGLE.COM",
+        "Registrar": "MarkMonitor Inc.",
+        "Creation Date": [
+            "1997-09-15 04:00:00+00:00",
+            "1997-09-15 07:00:00+00:00"
+        ],
+        "Expiration Date": [
+            "2028-09-14 04:00:00+00:00",
+            "2028-09-14 07:00:00+00:00",
+            "2028-09-13 07:00:00+00:00"
+        ],
+        "Updated Date": [
+            "2019-09-09 15:39:04+00:00",
+            "2024-08-02 02:17:33+00:00"
+        ],
+        "Domain Status": [
+            "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+            "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+            "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited",
+            "serverDeleteProhibited https://icann.org/epp#serverDeleteProhibited",
+            "serverTransferProhibited https://icann.org/epp#serverTransferProhibited",
+            "serverUpdateProhibited https://icann.org/epp#serverUpdateProhibited",
+            "clientUpdateProhibited",
+            "clientTransferProhibited",
+            "clientDeleteProhibited",
+            "serverUpdateProhibited",
+            "serverTransferProhibited",
+            "serverDeleteProhibited",
+            "active"
+        ],
+        "Name Servers": [
+            "NS1.GOOGLE.COM",
+            "NS2.GOOGLE.COM",
+            "NS3.GOOGLE.COM",
+            "NS4.GOOGLE.COM"
+        ],
+        "Registrant": "REDACTED REGISTRANT",
+        "Organization": "REDACTED FOR PRIVACY",
+        "Country": "US"
+    },
+    "security_analysis": {
+        "SPF": {
+            "status": "Present",
+            "records": [
+                "v=spf1 include:_spf.google.com ~all"
+            ],
+            "observation": "Soft-fail policy detected."
+        },
+        "DMARC": {
+            "status": "Present",
+            "records": [
+                "v=DMARC1; p=reject; rua=mailto:mailauth-reports@google.com"
+            ],
+            "observation": "DMARC policy: p=reject"
+        }
+    }
+}
